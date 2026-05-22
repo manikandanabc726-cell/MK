@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="navbar.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #7fb6e9;
+    }
+
+    .page {
+      padding: 20px;
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, #075E54, #128C7E);
+      color: rgb(237, 240, 241);
+      padding: 35px;
+      border-radius: 18px;
+      text-align: center;
+      animation: fade 0.5s ease;
+    }
+
+    @keyframes fade {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* COMPANY LOGO */
+.logo{
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 15px;
+  background: white;
+  padding: 6px;
+  margin-bottom: 15px;
+  
+
+  animation: fade 1s ease;
+}
+
+/* PROFILE IMAGE */
+.profile{
+  width: 120px;
+  height: 150px;
+
+  object-fit: cover;
+
+  border-radius: 20px; /* square with smooth corners */
+
+  border: 4px solid white;
+
+  box-shadow: 0 0 20px rgba(255,255,255,0.4);
+
+  position: relative;
+
+  top: -5px;   /* move little top */
+  left: 210px;   /* move right */
+
+  animation: zoom 1s ease;
+}
+
+/* PROFILE ANIMATION */
+@keyframes zoom{
+  from{
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  to{
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+
+    .hero h1 {
+      margin: 10px 0;
+      font-size: 26px;
+    }
+
+    .hero p {
+      opacity: 0.9;
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 15px;
+      background: #25D366;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    .btn:active {
+      transform: scale(0.9);
+    }
+
+    /* SECTION */
+    .section {
+      margin-top: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      margin-top: 10px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    .card i {
+      color: #075E54;
+      margin-right: 8px;
+    }
+
+    .highlight {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .box {
+      background: white;
+      padding: 15px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="page">
+
+  <!-- HERO -->
+<div class="hero">
+
+  <!-- COMPANY LOGO -->
+  <img src="m.png" class="logo">
+
+  <!-- PROFILE PHOTO -->
+  <img src="n.jpg" class="profile">
+
+  <h1>Hi, I'm Mani Kandan</h1>
+
+  <p>Full Stack Developer</p>
+
+  <p>I build modern web & mobile applications</p>
+
+  <a href="contact.html" class="btn">Hire Me</a>
+
+</div>
+
+  <!-- HIGHLIGHTS -->
+  <div class="section highlight">
+
+    <div class="box">
+      <h3>10+</h3>
+      <p>Projects</p>
+    </div>
+
+    <div class="box">
+      <h3>Full Stack</h3>
+      <p>Developer</p>
+    </div>
+
+    <div class="box">
+      <h3>React</h3>
+      <p>Frontend</p>
+    </div>
+
+    <div class="box">
+      <h3>Node.js</h3>
+      <p>Backend</p>
+    </div>
+
+  </div>
+
+  <!-- CONTACT INFO -->
+  <div class="section">
+
+    <div class="card">
+      <i class="fa-solid fa-phone"></i> +91 9047466713
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-envelope"></i> 
+      manikandanthb@gmail.com
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-location-dot"></i> SIVAGANGA, Tamil Nadu
+    </div>
+
+  </div>
+
+</div>
+
+<!-- NAVBAR -->
+<div class="bottom-nav">
+
+  <a href="index.html" class="nav-item active">
+    <i class="fa-solid fa-house"></i>
+    Home
+  </a>
+
+  <a href="about.html" class="nav-item">
+    <i class="fa-solid fa-user"></i>
+    About
+  </a>
+
+  <a href="projects.html" class="nav-item">
+    <i class="fa-solid fa-diagram-project"></i>
+    Projects
+  </a>
+
+  <a href="contact.html" class="nav-item">
+    <i class="fa-solid fa-phone"></i>
+    Contact
+  </a>
+
+</div>
+
+</body>
+</html>
